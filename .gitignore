@@ -15,17 +15,3 @@ android/app/src/main/assets/capacitor.config.json
 android/app/src/main/assets/capacitor.plugins.json
 android/capacitor-cordova-android-plugins/
 web/public/ffmpeg/
-
-# Build, cache & secret exclusions
-.env
-.env.*
-!.env.example
-.npm-cache/
-.build/
-DerivedData/
-.gradle/
-__pycache__/
-.venv/
-*.apk
-*.aab
-*.ipa
